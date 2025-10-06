@@ -66,7 +66,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand Section */}
           <div className="col-span-1 md:col-span-2">
-            <h3 className="text-xl font-bold mb-4">Henry Dikachi</h3>
+            <h3 className="text-xl font-bold mb-4">Henry O Dikachi</h3>
             <p className="text-gray-400 mb-6 max-w-md">
               Full-stack developer passionate about creating innovative web
               solutions. Let's work together to bring your ideas to life.
@@ -110,7 +110,7 @@ export default function Footer() {
             <div className="space-y-2 text-gray-400">
               <p>📍 lagos, NG</p>
               <p>📧 2g.dikachi@gmail.com</p>
-              <p>📱 +234 806 902 2950</p>
+              <p>📱 +2348069022950</p>
             </div>
           </div>
         </div>
